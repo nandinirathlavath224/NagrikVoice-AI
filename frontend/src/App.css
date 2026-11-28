@@ -1,0 +1,57 @@
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  isolation: isolate;
+}
+
+/* Continuous Charminar background across the website */
+#root::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background-image: url("/images/charminar.png");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: auto 100vh;
+
+  opacity: 0.18;
+  mix-blend-mode: multiply;
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #FFF8F3;
+  color: #32164F;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Keep website content above the background */
+#root > * {
+  position: relative;
+}
+
+/* Mobile background adjustment */
+@media (max-width: 768px) {
+  #root::before {
+    background-position: center center;
+    background-size: auto 65vh;
+    opacity: 0.12;
+  }
+}

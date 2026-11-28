@@ -1,0 +1,681 @@
+/* =================================
+   NAGRIKVOICE AI
+   VOICE COMPLAINT SECTION
+   SUNSET ORCHID THEME
+================================= */
+
+.voice-section {
+  position: relative;
+  padding: 100px 8%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 8% 15%, rgba(217, 70, 168, 0.10), transparent 32%),
+    radial-gradient(circle at 90% 80%, rgba(84, 32, 140, 0.10), transparent 35%),
+    linear-gradient(135deg, #FFF8F3, #F3E8F8 55%, #FFE1D2);
+}
+
+.voice-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* =================================
+   SECTION HEADING
+================================= */
+
+.voice-section .section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 48px;
+}
+
+.voice-section .section-heading .section-label {
+  display: inline-block;
+  padding: 9px 19px;
+  background: #F9E8F5;
+  color: #D946A8;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.voice-section .section-heading h2 {
+  color: #32164F;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(29px, 4vw, 40px);
+  font-weight: 800;
+  margin: 18px 0 12px;
+}
+
+.voice-section .section-heading p {
+  color: #796583;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =================================
+   MAIN FORM BOX
+================================= */
+
+.voice-box {
+  max-width: 760px;
+  margin: auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.93);
+  border: 1px solid #EADDED;
+  border-radius: 27px;
+  box-shadow: 0 20px 60px rgba(84, 32, 140, 0.10);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* =================================
+   LANGUAGE SELECTION
+================================= */
+
+.language-selection {
+  padding: 28px;
+  margin-bottom: 28px;
+  background: linear-gradient(135deg, #F9F0FA, #FFF4EF);
+  border: 1px solid #EADDED;
+  border-radius: 21px;
+  text-align: left;
+}
+
+.language-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 24px;
+  color: #7542AE;
+}
+
+.language-title > svg {
+  flex-shrink: 0;
+  width: 25px;
+  height: 25px;
+}
+
+.language-title h3 {
+  color: #32164F;
+  font-family: "Manrope", sans-serif;
+  font-size: 19px;
+  margin: 0 0 5px;
+}
+
+.language-title p {
+  color: #887594;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Language Cards */
+
+.language-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.language-card {
+  position: relative;
+  min-height: 145px;
+  padding: 18px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  background: white;
+  border: 2px solid #EADDED;
+  border-radius: 17px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(84, 32, 140, 0.05);
+}
+
+.language-card:hover:not(:disabled) {
+  transform: translateY(-6px);
+  border-color: #D946A8;
+  box-shadow: 0 12px 25px rgba(217, 70, 168, 0.13);
+}
+
+.language-symbol {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #F3E8F8;
+  color: #7542AE;
+  font-size: 19px;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.language-name {
+  color: #32164F;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.language-card.selected .language-name {
+  color: #54208C;
+}
+
+.language-card.selected {
+  background: linear-gradient(145deg, #F3E8F8, #FFEAF5);
+  border: 2px solid #D946A8;
+  box-shadow: 0 8px 22px rgba(217, 70, 168, 0.14);
+  transform: translateY(-3px);
+}
+
+.language-card.selected .language-symbol {
+  background: linear-gradient(135deg, #54208C, #D946A8);
+  color: white;
+  box-shadow: 0 5px 12px rgba(84, 32, 140, 0.2);
+}
+
+.language-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #96869F;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.language-card.selected .language-status {
+  color: #A83A91;
+}
+
+.language-card:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =================================
+   SELECTED CATEGORY
+================================= */
+
+.selected-category {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 15px;
+  margin: 18px auto 24px;
+  background: #F3E8F8;
+  border: 1px solid #E4D0ED;
+  border-radius: 12px;
+  color: #7542AE;
+  font-size: 14px;
+}
+
+.selected-category svg {
+  flex-shrink: 0;
+}
+
+/* =================================
+   LOCATION SECTION
+================================= */
+
+.location-box {
+  width: 100%;
+  margin: 25px auto 35px;
+  padding: 25px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #FFF8F3, #F9F0FA);
+  border: 1px solid #EADDED;
+  border-radius: 19px;
+  text-align: left;
+}
+
+.location-box h3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #32164F;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.location-box h3 svg {
+  color: #D946A8;
+}
+
+.location-box > p {
+  text-align: center;
+  color: #887594;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+/* GPS Button */
+
+.location-detect-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 18px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #54208C, #D946A8);
+  color: white;
+  border: none;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 7px 18px rgba(84, 32, 140, 0.15);
+}
+
+.location-detect-button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(84, 32, 140, 0.22);
+}
+
+.location-detect-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* GPS Success */
+
+.location-success {
+  padding: 15px;
+  margin-bottom: 22px;
+  background: #F1F9F2;
+  color: #27834D;
+  border: 1px solid #CBE8D0;
+  border-radius: 10px;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.location-success svg {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.location-success p {
+  margin: 8px 0 0;
+  color: #52775E;
+  font-size: 13px;
+}
+
+/* Manual Location */
+
+.manual-location {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.manual-location label {
+  color: #542D6B;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.manual-location input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #E3D6E8;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  color: #32164F;
+  font-size: 14px;
+}
+
+.manual-location input:focus {
+  border-color: #D946A8;
+  box-shadow: 0 0 0 3px rgba(217, 70, 168, 0.10);
+}
+
+.manual-location input::placeholder {
+  color: #A797AE;
+}
+
+.location-error {
+  margin-top: 12px;
+  color: #DC3545;
+  font-size: 13px;
+}
+
+/* =================================
+   MICROPHONE SECTION
+================================= */
+
+.microphone-area {
+  position: relative;
+  padding: 40px 20px;
+  margin: 25px 0;
+  background:
+    radial-gradient(circle at center, rgba(217, 70, 168, 0.12), transparent 65%),
+    linear-gradient(135deg, #F3E8F8, #FFF0F5, #FFF8F3);
+  border: 1px solid #EADDED;
+  border-radius: 22px;
+}
+
+.microphone {
+  width: 110px;
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 22px;
+  color: white;
+  background: linear-gradient(135deg, #54208C, #D946A8);
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(84, 32, 140, 0.25);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.microphone:hover:not(:disabled) {
+  transform: scale(1.08);
+}
+
+.microphone.active {
+  background: linear-gradient(135deg, #E05270, #C62855);
+  animation: voicePulse 1.2s infinite;
+}
+
+.microphone:disabled {
+  cursor: not-allowed;
+}
+
+@keyframes voicePulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 70, 168, 0.35);
+  }
+  70% {
+    box-shadow: 0 0 0 23px rgba(217, 70, 168, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 70, 168, 0);
+  }
+}
+
+.microphone-area h3 {
+  color: #32164F;
+  font-family: "Manrope", sans-serif;
+  font-size: 23px;
+  margin: 0 0 10px;
+}
+
+.microphone-area p {
+  color: #796583;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =================================
+   ERROR MESSAGE
+================================= */
+
+.error-message {
+  padding: 13px 16px;
+  margin: 18px 0;
+  background: #FFF1F1;
+  border: 1px solid #FFD0D0;
+  border-radius: 10px;
+  color: #DC2626;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* =================================
+   COMPLAINT TRANSCRIPT
+================================= */
+
+.transcript-box {
+  padding: 23px;
+  margin-top: 28px;
+  background: #FCF8FD;
+  border: 1px solid #EADDED;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.transcript-box h4 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #7542AE;
+  font-size: 17px;
+  margin: 0 0 14px;
+}
+
+.transcript-box p {
+  color: #543C62;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.listen-button,
+.submit-complaint {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #7542AE, #D946A8);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.listen-button:hover,
+.submit-complaint:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px rgba(84, 32, 140, 0.18);
+}
+
+.submit-complaint {
+  background: linear-gradient(135deg, #54208C, #7542AE);
+}
+
+.submit-complaint:hover:not(:disabled) {
+  background: linear-gradient(135deg, #42166F, #A83A91);
+}
+
+.submit-complaint:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =================================
+   SUCCESSFUL REGISTRATION
+================================= */
+
+.success-box {
+  padding: 28px;
+  margin-top: 25px;
+  background: linear-gradient(135deg, #F3E8F8, #FFF8F3);
+  border: 1px solid #E4D0ED;
+  border-radius: 16px;
+}
+
+.success-box > svg {
+  color: #27834D;
+}
+
+.success-box h3 {
+  color: #32164F;
+  font-family: "Manrope", sans-serif;
+  font-size: 22px;
+  margin-top: 18px;
+}
+
+.success-box > p {
+  color: #796583;
+  margin: 12px 0 25px;
+}
+
+.complaint-details {
+  padding: 20px;
+  background: white;
+  border: 1px solid #EADDED;
+  border-radius: 12px;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.complaint-details p {
+  color: #695775;
+  margin: 10px 0;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.complaint-details strong {
+  color: #32164F;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+  .voice-section {
+    padding: 65px 5%;
+  }
+
+  .voice-section .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .voice-section .section-heading p {
+    font-size: 14px;
+  }
+
+  .voice-box {
+    padding: 22px 16px;
+    border-radius: 19px;
+  }
+
+  .language-selection {
+    padding: 18px 13px;
+  }
+
+  .language-title h3 {
+    font-size: 16px;
+  }
+
+  .language-title p {
+    font-size: 12px;
+  }
+
+  .language-cards {
+    gap: 8px;
+  }
+
+  .language-card {
+    min-height: 130px;
+    padding: 12px 5px;
+    gap: 9px;
+  }
+
+  .language-symbol {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+
+  .language-name {
+    font-size: 15px;
+  }
+
+  .language-status {
+    font-size: 10px;
+  }
+
+  .location-box {
+    padding: 18px;
+    margin: 20px auto 28px;
+  }
+
+  .location-box h3 {
+    font-size: 18px;
+  }
+
+  .location-detect-button {
+    font-size: 13px;
+  }
+
+  .manual-location input {
+    font-size: 13px;
+  }
+
+  .microphone-area {
+    padding: 28px 15px;
+  }
+
+  .microphone {
+    width: 90px;
+    height: 90px;
+  }
+
+  .microphone-area h3 {
+    font-size: 20px;
+  }
+
+  .transcript-box {
+    padding: 17px;
+  }
+
+  .success-box {
+    padding: 20px 14px;
+  }
+
+  .success-box h3 {
+    font-size: 19px;
+  }
+
+  .listen-button,
+  .submit-complaint {
+    width: 100%;
+    margin: 6px 0;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .microphone,
+  .language-card,
+  .listen-button,
+  .submit-complaint,
+  .location-detect-button {
+    transition: none;
+    animation: none;
+  }
+}

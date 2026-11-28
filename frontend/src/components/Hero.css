@@ -1,0 +1,385 @@
+
+/* ==========================================
+   NAGRIKVOICE AI
+   CHARMINAR – SUNSET ORCHID HERO THEME
+========================================== */
+
+.hero {
+  min-height: 650px;
+  padding: 90px 9%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 85% 15%, #ffe1d2 0%, transparent 30%),
+    radial-gradient(circle at 5% 90%, #efdaf8 0%, transparent 35%),
+    linear-gradient(125deg, #fff8f3, #f8edf8 65%, #fff0e8);
+}
+
+/* Clear Charminar Background */
+/* Clearly Visible Charminar Background */
+.hero::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 31%;
+  width: 360px;
+  height: 470px;
+
+  background-image: url("/images/charminar.jpg");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: contain;
+
+  opacity: 0.42;
+  filter: none;
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Decorative Circle */
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border: 1px solid rgba(217, 70, 168, 0.15);
+  border-radius: 50%;
+  bottom: -130px;
+  left: 35%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Hero Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 17px;
+  background: rgba(255, 255, 255, 0.78);
+  color: #7542AE;
+  border: 1px solid #ead7f3;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 5px 18px rgba(84, 32, 140, 0.07);
+}
+
+/* Main Heading */
+.hero-content h1 {
+  font-size: clamp(40px, 5vw, 66px);
+  line-height: 1.15;
+  color: #32164F;
+  margin: 28px 0;
+  letter-spacing: -2.5px;
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+}
+
+.hero-content h1 span {
+  background: linear-gradient(110deg, #54208C, #D946A8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Description */
+.hero-description {
+  max-width: 510px;
+  color: #75647F;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 23px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.primary-btn {
+  background: linear-gradient(120deg, #54208C, #D946A8);
+  color: white;
+  box-shadow: 0 10px 25px rgba(151, 54, 157, 0.25);
+}
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(151, 54, 157, 0.35);
+}
+
+.secondary-btn {
+  color: #54208C;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #e5d4ee;
+}
+
+.secondary-btn:hover {
+  background: #f3e8f8;
+  transform: translateY(-3px);
+}
+
+/* Features */
+.hero-features {
+  display: flex;
+  gap: 27px;
+  margin-top: 42px;
+  flex-wrap: wrap;
+}
+
+.hero-features div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #796583;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.hero-features svg {
+  color: #D946A8;
+}
+
+/* Voice Assistant Card */
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  z-index: 2;
+}
+
+.voice-card {
+  width: 100%;
+  max-width: 375px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 32px;
+  border-radius: 27px;
+  text-align: center;
+  border: 1px solid rgba(217, 70, 168, 0.13);
+  box-shadow:
+    0 25px 70px rgba(84, 32, 140, 0.12),
+    0 5px 15px rgba(217, 70, 168, 0.06);
+  backdrop-filter: blur(15px);
+  transition: transform 0.35s ease;
+}
+
+.voice-card:hover {
+  transform: translateY(-7px);
+}
+
+/* Card Header */
+.voice-card-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #796583;
+  letter-spacing: 1.3px;
+}
+
+.online-dot {
+  width: 9px;
+  height: 9px;
+  background: #D946A8;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(217, 70, 168, 0.5);
+}
+
+.live-label {
+  margin-left: auto;
+  color: #7542AE;
+  background: #f3e8f8;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+/* Microphone */
+.mic-circle {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(145deg, #7542AE, #D946A8);
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 43px auto 30px;
+  box-shadow:
+    0 0 0 13px #f4e7f6,
+    0 0 0 27px #fff2ed,
+    0 15px 35px rgba(151, 54, 157, 0.25);
+  animation: orchidPulse 3s infinite ease-in-out;
+}
+
+@keyframes orchidPulse {
+  0%, 100% {
+    box-shadow:
+      0 0 0 13px #f4e7f6,
+      0 0 0 27px #fff2ed,
+      0 15px 35px rgba(151, 54, 157, 0.25);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 17px #f4e7f6,
+      0 0 0 33px #fff2ed,
+      0 18px 40px rgba(151, 54, 157, 0.32);
+  }
+}
+
+/* Card Text */
+.voice-card h3 {
+  color: #32164F;
+  font-size: 22px;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+
+.voice-card p {
+  color: #897992;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* Languages */
+.voice-language {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f6edf8;
+  color: #7542AE;
+  padding: 11px 16px;
+  border: 1px solid #ead7f3;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 18px;
+}
+
+/* Sound Wave */
+.voice-wave {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 65px;
+  margin-top: 17px;
+}
+
+.voice-wave span {
+  width: 4px;
+  background: linear-gradient(180deg, #D946A8, #7542AE);
+  border-radius: 10px;
+}
+
+/* Floating Tag */
+.floating-tag {
+  position: absolute;
+  bottom: 0;
+  right: -5px;
+  background: white;
+  padding: 15px 19px;
+  border: 1px solid #f0d9ed;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(84, 32, 140, 0.12);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #7542AE;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 70px 7%;
+    gap: 35px;
+  }
+
+  .hero-visual {
+    margin-top: 10px;
+  }
+
+  .hero::before {
+    right: 0;
+    width: 100%;
+    height: 350px;
+    opacity: 0.12;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .hero {
+    padding: 48px 6%;
+  }
+
+  .hero-content h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-features {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+  }
+
+  .voice-card {
+    padding: 25px 20px;
+  }
+
+  .floating-tag {
+    right: -3px;
+    bottom: -10px;
+    font-size: 10px;
+  }
+
+  .hero::before {
+    height: 280px;
+    opacity: 0.10;
+  }
+}
