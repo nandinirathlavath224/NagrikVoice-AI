@@ -28,3 +28,8 @@ Thumbs.db
 
 # Editor files
 .vscode/
+.neon
+# Local Neon CLI configuration
+/neon.ts
+/package.json
+/package-lock.json

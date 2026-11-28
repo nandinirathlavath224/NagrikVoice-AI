@@ -28,12 +28,6 @@
   right: 31%;
   width: 360px;
   height: 470px;
-
-  background-image: url("/images/charminar.jpg");
-  background-repeat: no-repeat;
-  background-position: center bottom;
-  background-size: contain;
-
   opacity: 0.42;
   filter: none;
 

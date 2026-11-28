@@ -8,6 +8,7 @@ import {
   MapPin,
   Navigation,
 } from "lucide-react";
+import API_BASE_URL from "../api";
 import "./VoiceComplaint.css";
 
 function VoiceComplaint() {
@@ -301,7 +302,7 @@ function VoiceComplaint() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/complaints",
+        `${API_BASE_URL}/complaints`,
         {
           method: "POST",
           headers: {

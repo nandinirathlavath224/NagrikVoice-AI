@@ -13,6 +13,7 @@ import {
   ArrowRight,
   CircleCheck,
 } from "lucide-react";
+import API_BASE_URL from "../api";
 import "./TrackComplaint.css";
 
 function TrackComplaint() {
@@ -75,7 +76,7 @@ function TrackComplaint() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/complaints/${encodeURIComponent(
+        `${API_BASE_URL}/complaints/${encodeURIComponent(
           referenceId.trim().toUpperCase()
         )}`
       );
